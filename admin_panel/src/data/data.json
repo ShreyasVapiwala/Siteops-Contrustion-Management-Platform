@@ -1,0 +1,475 @@
+{
+  "workers": [
+    {
+      "id": "WRK-001",
+      "name": "Rohan Sharma",
+      "role": "Senior Mason",
+      "department": "Structural",
+      "phone": "+91 98765 43210",
+      "email": "rohan.sharma@haziri.com",
+      "trustScore": 92,
+      "status": "active",
+      "joinDate": "2020-03-15",
+      "projectsCompleted": 45,
+      "currentProject": "Andheri Commercial Hub",
+      "skills": [
+        "Masonry",
+        "Concrete Work",
+        "Blueprint Reading"
+      ],
+      "attendance": 98,
+      "safetyRating": 95
+    },
+    {
+      "id": "WRK-002",
+      "name": "Meera Singh",
+      "role": "Electrician",
+      "department": "Electrical",
+      "phone": "+91 98765 12345",
+      "email": "meera.singh@haziri.com",
+      "trustScore": 88,
+      "status": "active",
+      "joinDate": "2019-07-22",
+      "projectsCompleted": 62,
+      "currentProject": "Skyline Towers Phase 2",
+      "skills": [
+        "Electrical Wiring",
+        "Panel Installation",
+        "Safety Systems"
+      ],
+      "attendance": 95,
+      "safetyRating": 98
+    },
+    {
+      "id": "WRK-003",
+      "name": "Jatin Verma",
+      "role": "Crane Operator",
+      "department": "Heavy Equipment",
+      "phone": "+91 99887 76655",
+      "email": "jatin.verma@haziri.com",
+      "trustScore": 95,
+      "status": "active",
+      "joinDate": "2018-01-10",
+      "projectsCompleted": 78,
+      "currentProject": "Andheri Commercial Hub",
+      "skills": [
+        "Tower Crane",
+        "Mobile Crane",
+        "Rigging"
+      ],
+      "attendance": 97,
+      "safetyRating": 100
+    },
+    {
+      "id": "WRK-004",
+      "name": "Esha Rao",
+      "role": "Welder",
+      "department": "Steel Works",
+      "phone": "+91 91234 56789",
+      "email": "esha.rao@haziri.com",
+      "trustScore": 76,
+      "status": "active",
+      "joinDate": "2021-05-18",
+      "projectsCompleted": 28,
+      "currentProject": "Mumbai Metro Line 3",
+      "skills": [
+        "MIG Welding",
+        "TIG Welding",
+        "Structural Welding"
+      ],
+      "attendance": 89,
+      "safetyRating": 85
+    },
+    {
+      "id": "WRK-005",
+      "name": "Manoj Tiwari",
+      "role": "Carpenter",
+      "department": "Framing",
+      "phone": "+91 98989 89898",
+      "email": "manoj.tiwari@haziri.com",
+      "trustScore": 84,
+      "status": "on-leave",
+      "joinDate": "2020-09-05",
+      "projectsCompleted": 35,
+      "currentProject": "Residential Complex A",
+      "skills": [
+        "Framing",
+        "Finishing",
+        "Cabinet Installation"
+      ],
+      "attendance": 92,
+      "safetyRating": 90
+    },
+    {
+      "id": "WRK-006",
+      "name": "Deepak Patel",
+      "role": "Plumber",
+      "department": "Plumbing",
+      "phone": "+91 90000 11111",
+      "email": "deepak.patel@haziri.com",
+      "trustScore": 91,
+      "status": "active",
+      "joinDate": "2019-02-28",
+      "projectsCompleted": 55,
+      "currentProject": "Vile Parle Hospital Wing B",
+      "skills": [
+        "Pipe Fitting",
+        "Drainage Systems",
+        "Water Heaters"
+      ],
+      "attendance": 96,
+      "safetyRating": 93
+    },
+    {
+      "id": "WRK-007",
+      "name": "Sanya Kapoor",
+      "role": "Safety Inspector",
+      "department": "Safety",
+      "phone": "+91 92222 33333",
+      "email": "sanya.kapoor@haziri.com",
+      "trustScore": 98,
+      "status": "active",
+      "joinDate": "2017-11-12",
+      "projectsCompleted": 120,
+      "currentProject": "All Sites",
+      "skills": [
+        "OSHA Compliance",
+        "Risk Assessment",
+        "Training"
+      ],
+      "attendance": 99,
+      "safetyRating": 100
+    },
+    {
+      "id": "WRK-008",
+      "name": "Chetan Mehta",
+      "role": "Concrete Finisher",
+      "department": "Structural",
+      "phone": "+91 93333 44444",
+      "email": "chetan.mehta@haziri.com",
+      "trustScore": 65,
+      "status": "active",
+      "joinDate": "2022-03-01",
+      "projectsCompleted": 15,
+      "currentProject": "Andheri Commercial Hub",
+      "skills": [
+        "Concrete Pouring",
+        "Finishing",
+        "Stamping"
+      ],
+      "attendance": 82,
+      "safetyRating": 78
+    }
+  ],
+  "coordinators": [
+    {
+      "id": "CRD-001",
+      "name": "Jayashree Menon",
+      "role": "Project Manager",
+      "department": "Management",
+      "phone": "+91 94444 55555",
+      "email": "jayashree.menon@haziri.com",
+      "trustScore": 96,
+      "status": "active",
+      "joinDate": "2016-04-20",
+      "projectsManaged": 32,
+      "currentProject": "Andheri Commercial Hub",
+      "teamSize": 45,
+      "certifications": [
+        "PMP",
+        "LEED AP",
+        "OSHA 30"
+      ]
+    },
+    {
+      "id": "CRD-002",
+      "name": "Tushar Agarwal",
+      "role": "Site Supervisor",
+      "department": "Operations",
+      "phone": "+91 95555 66666",
+      "email": "tushar.agarwal@haziri.com",
+      "trustScore": 89,
+      "status": "active",
+      "joinDate": "2018-08-15",
+      "projectsManaged": 18,
+      "currentProject": "Skyline Towers Phase 2",
+      "teamSize": 28,
+      "certifications": [
+        "OSHA 30",
+        "First Aid",
+        "Equipment Safety"
+      ]
+    },
+    {
+      "id": "CRD-003",
+      "name": "Laveena Wadhwa",
+      "role": "Quality Manager",
+      "department": "Quality Assurance",
+      "phone": "+91 96666 77777",
+      "email": "laveena.wadhwa@haziri.com",
+      "trustScore": 94,
+      "status": "active",
+      "joinDate": "2017-02-10",
+      "projectsManaged": 48,
+      "currentProject": "All Projects",
+      "teamSize": 12,
+      "certifications": [
+        "CQM",
+        "Six Sigma",
+        "ISO 9001"
+      ]
+    },
+    {
+      "id": "CRD-004",
+      "name": "Manish Joshi",
+      "role": "Safety Coordinator",
+      "department": "Safety",
+      "phone": "+91 97777 88888",
+      "email": "manish.joshi@haziri.com",
+      "trustScore": 97,
+      "status": "active",
+      "joinDate": "2015-09-01",
+      "projectsManaged": 65,
+      "currentProject": "All Sites",
+      "teamSize": 8,
+      "certifications": [
+        "CSP",
+        "CHST",
+        "OSHA 500"
+      ]
+    },
+    {
+      "id": "CRD-005",
+      "name": "Ananya Fernandez",
+      "role": "Logistics Coordinator",
+      "department": "Logistics",
+      "phone": "+91 98888 99999",
+      "email": "ananya.fernandez@haziri.com",
+      "trustScore": 82,
+      "status": "active",
+      "joinDate": "2020-01-15",
+      "projectsManaged": 22,
+      "currentProject": "Mumbai Metro Line 3",
+      "teamSize": 15,
+      "certifications": [
+        "CLTD",
+        "Lean Six Sigma"
+      ]
+    },
+    {
+      "id": "CRD-006",
+      "name": "Rahul Lal",
+      "role": "Engineering Lead",
+      "department": "Engineering",
+      "phone": "+91 99999 00000",
+      "email": "rahul.lal@haziri.com",
+      "trustScore": 91,
+      "status": "on-leave",
+      "joinDate": "2019-06-20",
+      "projectsManaged": 15,
+      "currentProject": "Vile Parle Hospital Wing B",
+      "teamSize": 20,
+      "certifications": [
+        "PE",
+        "SE",
+        "LEED AP"
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "id": "MAT-001",
+      "name": "Ambuja Cement (PPC)",
+      "category": "Structural",
+      "quantity": 850,
+      "unit": "Bags",
+      "stockStatus": "In Stock",
+      "unitPrice": 12.50,
+      "supplier": "BuildMart India",
+      "lastRestocked": "2024-01-28",
+      "reorderLevel": 200
+    },
+    {
+      "id": "MAT-002",
+      "name": "Tata Tiscon Rebar 16mm",
+      "category": "Structural",
+      "quantity": 45,
+      "unit": "Tons",
+      "stockStatus": "Low Stock",
+      "unitPrice": 980.00,
+      "supplier": "SteelWorks Pro",
+      "lastRestocked": "2024-01-15",
+      "reorderLevel": 50
+    },
+    {
+      "id": "MAT-003",
+      "name": "Teak Wood 4×4",
+      "category": "Framing",
+      "quantity": 1200,
+      "unit": "Units",
+      "stockStatus": "In Stock",
+      "unitPrice": 18.75,
+      "supplier": "Mahalaxmi Timbers",
+      "lastRestocked": "2024-01-25",
+      "reorderLevel": 300
+    },
+    {
+      "id": "MAT-004",
+      "name": "Gypsum Boards",
+      "category": "Finishing",
+      "quantity": 320,
+      "unit": "Sheets",
+      "stockStatus": "In Stock",
+      "unitPrice": 22.40,
+      "supplier": "FinishPro Materials",
+      "lastRestocked": "2024-01-20",
+      "reorderLevel": 100
+    },
+    {
+      "id": "MAT-005",
+      "name": "Fevicol Probond",
+      "category": "Chemicals",
+      "quantity": 0,
+      "unit": "Gallons",
+      "stockStatus": "Out of Stock",
+      "unitPrice": 45.00,
+      "supplier": "Pidilite Ind.",
+      "lastRestocked": "2024-01-05",
+      "reorderLevel": 25
+    },
+    {
+      "id": "MAT-006",
+      "name": "Kajaria Floor Tiles",
+      "category": "Finishing",
+      "quantity": 2500,
+      "unit": "Sq Ft",
+      "stockStatus": "In Stock",
+      "unitPrice": 3.25,
+      "supplier": "TileMaster Co.",
+      "lastRestocked": "2024-01-22",
+      "reorderLevel": 500
+    },
+    {
+      "id": "MAT-007",
+      "name": "Polycab Wires 2.5sqmm",
+      "category": "Electrical",
+      "quantity": 15000,
+      "unit": "Feet",
+      "stockStatus": "In Stock",
+      "unitPrice": 0.85,
+      "supplier": "PowerLine Supply",
+      "lastRestocked": "2024-01-18",
+      "reorderLevel": 5000
+    },
+    {
+      "id": "MAT-008",
+      "name": "Supreme PVC Pipes 4-inch",
+      "category": "Plumbing",
+      "quantity": 180,
+      "unit": "Units",
+      "stockStatus": "Low Stock",
+      "unitPrice": 28.50,
+      "supplier": "PipeMaster Inc.",
+      "lastRestocked": "2024-01-10",
+      "reorderLevel": 200
+    },
+    {
+      "id": "MAT-009",
+      "name": "Safety Helmets (Yellow)",
+      "category": "Safety",
+      "quantity": 85,
+      "unit": "Units",
+      "stockStatus": "In Stock",
+      "unitPrice": 35.00,
+      "supplier": "SafetyFirst Equipment",
+      "lastRestocked": "2024-01-28",
+      "reorderLevel": 30
+    },
+    {
+      "id": "MAT-010",
+      "name": "Ultratech Ready Mix",
+      "category": "Structural",
+      "quantity": 120,
+      "unit": "Cubic Yards",
+      "stockStatus": "In Stock",
+      "unitPrice": 145.00,
+      "supplier": "ConcretePro",
+      "lastRestocked": "2024-01-27",
+      "reorderLevel": 50
+    }
+  ],
+  "projectFeed": [
+    {
+      "id": "FEED-001",
+      "title": "Foundation Poured",
+      "description": "Block B groundwork completed ahead of schedule by Team Alpha.",
+      "status": "success",
+      "time": "09:42 AM",
+      "assignee": "Rohan Sharma",
+      "location": "Zone 4"
+    },
+    {
+      "id": "FEED-002",
+      "title": "Concrete Delivery",
+      "description": "3 units of Grade-40 concrete arriving at Gate 2 tomorrow.",
+      "status": "scheduled",
+      "time": "Tomorrow, 08:00 AM",
+      "assignee": "LogiTruck Inc."
+    },
+    {
+      "id": "FEED-003",
+      "title": "Safety Audit Required",
+      "description": "Scaffolding inspection overdue for West Wing Zone C facade.",
+      "status": "urgent",
+      "time": "Overdue by 4h",
+      "assignee": "High Risk Area"
+    },
+    {
+      "id": "FEED-004",
+      "title": "New Personnel Onboarded",
+      "description": "5 new electricians joined the team for Phase 3 electrical work.",
+      "status": "info",
+      "time": "Yesterday",
+      "assignee": "HR Department"
+    },
+    {
+      "id": "FEED-005",
+      "title": "Equipment Maintenance",
+      "description": "Tower Crane A scheduled for routine maintenance check.",
+      "status": "scheduled",
+      "time": "Tomorrow, 06:00 AM",
+      "assignee": "Maintenance Team"
+    }
+  ],
+  "dashboardStats": {
+    "activeWorkers": 124,
+    "coordinatorsOnline": 8,
+    "pendingDeliveries": 2,
+    "overallCompletion": 74,
+    "completionChange": 5,
+    "weeksToDeadline": 12,
+    "estimatedCompletion": "Nov 15, 2026",
+    "currentProject": "Skyline Towers",
+    "currentPhase": "Phase 2",
+    "currentFocus": "Andheri Commercial Hub",
+    "currentZone": "Zone 4: Structural Integration"
+  },
+  "admin": {
+    "id": "ADM-001",
+    "name": "Rajesh Kumar",
+    "initials": "RK",
+    "role": "Project Manager",
+    "email": "rajesh.kumar@haziri.com",
+    "phone": "+91 99887 77665",
+    "department": "Management",
+    "joinDate": "2015-03-10",
+    "projectsManaged": 48,
+    "certifications": [
+      "PMP",
+      "LEED AP",
+      "OSHA 500",
+      "Six Sigma Black Belt"
+    ],
+    "bio": "Experienced construction project manager with over 15 years in the industry. Specializes in large-scale commercial and infrastructure projects in Mumbai."
+  }
+}
